@@ -25,15 +25,6 @@ The objective of this project is to recognize text from an image using Optical C
 ![Terminal Output](screenshots/terminal_output.png)
 
 ### Result File
-![Result File](screenshots/result_file.png)## Screenshots
-
-### Sample Image
-![Sample Image](screenshots/sample_image.png)
-
-### Terminal Output
-![Terminal Output](screenshots/terminal_output.png)
-
-### Result File
 ![Result File](screenshots/result_file.png)
 
 ### OCR Output
