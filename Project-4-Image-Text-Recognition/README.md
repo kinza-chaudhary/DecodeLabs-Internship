@@ -16,6 +16,32 @@ The objective of this project is to recognize text from an image using Optical C
 - Display extracted text
 - Save the processed image
 
+## Screenshots
+
+### Sample Image
+![Sample Image](screenshots/sample_image.png)
+
+### Terminal Output
+![Terminal Output](screenshots/terminal_output.png)
+
+### Result File
+![Result File](screenshots/result_file.png)## Screenshots
+
+### Sample Image
+![Sample Image](screenshots/sample_image.png)
+
+### Terminal Output
+![Terminal Output](screenshots/terminal_output.png)
+
+### Result File
+![Result File](screenshots/result_file.png)
+
+### OCR Output
+(Add the screenshot of result.txt)
+
+### Terminal Output
+(Add the screenshot of the terminal)
+
 ## Technologies Used
 
 - Python
